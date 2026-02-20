@@ -7,6 +7,7 @@ import { favoriteRoutes } from './favorite.routes';
 import { blockchainRoutes } from './blockchain.routes';
 import { walletRoutes } from './wallet.routes';
 import { marketplaceRoutes } from './marketplace.routes';
+import { noteRoutes } from './note.routes';
 
 export async function registerRoutes(fastify: FastifyInstance) {
   // Auth & User routes
@@ -22,6 +23,7 @@ export async function registerRoutes(fastify: FastifyInstance) {
   fastify.register(blockchainRoutes, { prefix: '/api/blockchain' });
   fastify.register(walletRoutes, { prefix: '/api/wallet' });
   fastify.register(marketplaceRoutes, { prefix: '/api/marketplace' });
+  fastify.register(noteRoutes, { prefix: '/api/notes' });
 
   // Health check
   fastify.get('/health', async () => {
@@ -33,4 +35,3 @@ export async function registerRoutes(fastify: FastifyInstance) {
     };
   });
 }
-

@@ -74,6 +74,13 @@ Blockchain-native car marketplace backend with Web3 integration.
 - `POST /api/favorites` - Add to favorites (requires auth)
 - `DELETE /api/favorites/:carId` - Remove from favorites (requires auth)
 
+### Notes
+- `POST /api/notes` - Create a new note
+- `GET /api/notes` - Retrieve all notes
+- `GET /api/notes/:id` - Retrieve a note by ID
+- `PUT /api/notes/:id` - Update a note by ID
+- `DELETE /api/notes/:id` - Delete a note by ID
+
 ### Health
 - `GET /health` - API health check
 
